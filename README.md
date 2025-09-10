@@ -24,11 +24,9 @@ python quantum_visualizer.py
 
 ## Screenshots & Videos
 
-<img src="screenshot1.png" width="45%" alt="Quantum Automata Screenshot 1">
-<img src="screenshot6.png" width="45%" alt="Quantum Automata Screenshot 6">
+<img src="screenshot1.png" width="45%" alt="Quantum Automata Screenshot 1"/><img src="screenshot6.png" width="45%" alt="Quantum Automata Screenshot 6">
 
-<img src="screenshot4.png" width="45%" alt="Quantum Automata Screenshot 4">
-<img src="screenshot5.png" width="45%" alt="Quantum Automata Screenshot 5">
+<img src="screenshot4.png" width="45%" alt="Quantum Automata Screenshot 4"/><img src="screenshot5.png" width="45%" alt="Quantum Automata Screenshot 5">
 
 ### Video Demos
 - [Demo 1](quantum_gravity01.mp4)
