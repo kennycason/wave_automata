@@ -24,19 +24,19 @@ python quantum_visualizer.py
 
 ## Screenshots & Videos
 
-<img src="screenshot.png" width="45%" alt="Quantum Automata Screenshot 1">
+<img src="screenshot1.png" width="45%" alt="Quantum Automata Screenshot 1">
 <img src="screenshot6.png" width="45%" alt="Quantum Automata Screenshot 6">
 
 <img src="screenshot4.png" width="45%" alt="Quantum Automata Screenshot 4">
 <img src="screenshot5.png" width="45%" alt="Quantum Automata Screenshot 5">
 
 ### Video Demos
-- [Quantum Gravity Demo 1](quantum_gravity01.mp4)
-- [Quantum Gravity Demo 2](quantum_gravity02.mp4)
-- [Quantum Gravity Demo 3](quantum_gravity03.mp4)
-- [Quantum Gravity Demo 4](quantum_gravity04.mp4)
-- [Quantum Gravity Demo 5](quantum_gravity05.mp4)
-- [Quantum Gravity Demo 6](quantum_gravity06.mp4)
+- [Demo 1](quantum_gravity01.mp4)
+- [Demo 2](quantum_gravity02.mp4)
+- [Demo 3](quantum_gravity03.mp4)
+- [Demo 4](quantum_gravity04.mp4)
+- [Demo 5](quantum_gravity05.mp4)
+- [Demo 6](quantum_gravity06.mp4)
 
 ## Core Files
 - quantum_fields.py – physics engine (wave fields, FFT gravity, fusion, explosions, ψ-wave stack)
